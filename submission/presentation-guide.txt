@@ -1,0 +1,70 @@
+PRESENTATION PLAN — POLEENE'S PERSONAL WEBSITE
+
+The assignment requires your own pre-recorded presentation and understanding
+of the code. This outline is preparation material, not a completed recording.
+Use your own words. Do not claim a learning experience that was not yours.
+
+Suggested length: 5–7 minutes (the assignment specifies no exact duration).
+
+0:00–0:40 — INTRODUCE YOUR WEBSITE
+Introduce yourself as Poleene Kay A. Mamugay, also called Yheyhen.
+Explain that the website shares your identity, interests and aspirations.
+Describe the pink palette, crochet details and editorial reference.
+
+0:40–2:50 — WALK THROUGH ALL SEVEN REQUIRED PAGES
+Home: introduce the portrait, short bio, selected creative work and motto.
+About: show your education and training; explain your interest in networking.
+Hobbies: discuss crochet, painting, nature, baking and documentary work.
+Gallery: enlarge a photograph and explain why its memory matters to you.
+Favorites: show the table, favorite colors, café drink and places.
+Dreams: explain your IT career plans, Canada, Japan and skills to develop.
+Contact: show email links and preview a fictional note. Explain that the
+demonstration does not send or save messages.
+Bonus: show the Playlist page and explain how it reflects different moods.
+Use the navigation to move between pages, demonstrating working links.
+
+2:50–4:00 — SHOW THE HTML
+Open index.html in your editor. Explain:
+- <!doctype html>, lang, charset and viewport: document and mobile setup.
+- header/nav/main/section/footer: meaningful document regions.
+- h1/h2/h3: a logical content hierarchy, not just different font sizes.
+- relative href paths: how the pages connect without a router or framework.
+- img alt/srcset/loading: descriptions, responsive images and lazy loading.
+Open favorites.html to show the table caption and scoped headings.
+Open contact.html to show explicit labels, required fields and email input.
+
+4:00–5:10 — SHOW THE CSS
+Open css/style.css. Explain:
+- :root custom properties hold the shared palette and type roles.
+- .editorial-grid uses Grid with two desktop columns and a 12px gap.
+- The mobile media query switches the panels to one column.
+- The hero uses position, z-index and a transparent image for overlapping
+  layers; the text and portrait remain separate accessible HTML elements.
+- The box model: a panel has content, padding, a boundary and outside space.
+- Hover and :focus-visible styles support mouse and keyboard visitors.
+- prefers-reduced-motion removes movement for visitors who request it.
+Resize the browser or show a mobile screenshot.
+
+5:10–5:40 — EXPLAIN THE JAVASCRIPT ENHANCEMENTS
+Show js/main.js. The menu updates aria-expanded; the gallery uses a native
+dialog; the contact preview inserts text safely using textContent.
+Explain that pages and navigation exist in HTML, so the site does not depend
+on JavaScript for its core content.
+
+5:40–6:30 — REFLECT IN YOUR OWN WORDS
+Choose two real observations you can explain, such as:
+- Why a consistent stylesheet helps eight pages feel connected.
+- How you learned to balance large hero type with a readable mobile layout.
+- What you changed after checking your website at different widths.
+Disclose AI assistance according to your instructor's expectations. Review
+and understand the code before recording, rather than reading this outline.
+
+RECORDING CHECKLIST
+[ ] Browser and code editor text are readable in the recording.
+[ ] Introduce yourself and explain the purpose and visual theme.
+[ ] Demonstrate all seven required pages and navigation.
+[ ] Explain actual HTML and CSS from your own submitted files.
+[ ] Show a responsive layout and working contact demo.
+[ ] Speak clearly and include a truthful personal reflection.
+[ ] Save and play back the recording to verify sound and picture.
+[ ] Submit the recording with the website ZIP, screenshots and accessible link.

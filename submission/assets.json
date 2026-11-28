@@ -1,0 +1,110 @@
+[
+  {
+    "source": "MYSELF.jfif",
+    "name": "portrait",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "source": "MYSELF (1).jfif",
+    "name": "portrait-original",
+    "width": 486,
+    "height": 692
+  },
+  {
+    "source": "MY SMALL BUSSINESS.jfif",
+    "name": "crochet-pair",
+    "width": 3024,
+    "height": 4032
+  },
+  {
+    "source": "MY SMALL BUSINESS (1).jfif",
+    "name": "crochet-character",
+    "width": 720,
+    "height": 720
+  },
+  {
+    "source": "MY ARTWORKS.jfif",
+    "name": "artwork",
+    "width": 3264,
+    "height": 2448
+  },
+  {
+    "source": "ME AS A DOCUMENTER IN NSTP.jfif",
+    "name": "documentary",
+    "width": 2000,
+    "height": 3000
+  },
+  {
+    "source": "MY TEAM MEMBER IN DOCUMENTARY.jfif",
+    "name": "documentary-team",
+    "width": 2000,
+    "height": 3000
+  },
+  {
+    "source": "NATURE LOVER.jfif",
+    "name": "nature",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "source": "ROADTRIPS.jfif",
+    "name": "roadtrip",
+    "width": 1536,
+    "height": 2048
+  },
+  {
+    "source": "COFFEE MY FAV DEEP CHOCO.jfif",
+    "name": "cafe",
+    "width": 843,
+    "height": 1124
+  },
+  {
+    "source": "MY FAMILY.jfif",
+    "name": "family",
+    "width": 720,
+    "height": 960
+  },
+  {
+    "source": "MY FRIENDS.jfif",
+    "name": "friends",
+    "width": 2048,
+    "height": 1536
+  },
+  {
+    "source": "MY FRIENDS (1).jfif",
+    "name": "friends-graduation",
+    "width": 1536,
+    "height": 2048
+  },
+  {
+    "source": "MY BABY PICTURE.jfif",
+    "name": "childhood",
+    "width": 2810,
+    "height": 4094
+  },
+  {
+    "source": "HIGHSCHOOL .jfif",
+    "name": "highschool",
+    "width": 1364,
+    "height": 2048
+  },
+  {
+    "source": "SENIOR HIGHSCHOOL.jfif",
+    "name": "senior-highschool",
+    "width": 720,
+    "height": 960
+  },
+  {
+    "source": "CISCO CERTIFICATION.jfif",
+    "name": "python-certificate",
+    "width": 685,
+    "height": 460
+  },
+  {
+    "source": "QUALIFICATION TESDA_ CONTENT CREATION (SOCIAL MEDIA LEVEL III).jfif",
+    "name": "content-certificate",
+    "width": 3120,
+    "height": 4160
+  }
+]

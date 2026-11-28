@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Document metadata, local stylesheets, and deferred enhancements. -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#fcecf3" />
+    <meta
+      name="description"
+      content="Contact — the personal website of Poleene Kay Mamugay, also known as Yheyhen."
+    />
+    <title>Contact · Poleene / Yheyhen</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <!-- Keyboard users can jump directly to the page content. -->
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="site-shell">
+      <!-- Shared site header and responsive navigation. -->
+      <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Yheyhen, home">
+          yheyhen
+          <span aria-hidden="true">♡</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+          Menu
+          <span aria-hidden="true">☰</span>
+        </button>
+        <nav id="main-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About me</a>
+          <a href="hobbies.html">Hobbies</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="favorites.html">Favorites</a>
+          <a href="dreams.html">Dreams</a>
+          <a href="contact.html" aria-current="page">Contact</a>
+          <a href="playlist.html">Playlist</a>
+        </nav>
+      </header>
+      <!-- Page content: keep one main heading (h1) per page. -->
+      <main id="main">
+        <header class="page-intro">
+          <p class="eyebrow">06 / SAY HELLO</p>
+          <h1>LET’S START A CONVERSATION.</h1>
+          <p class="intro-copy">
+            A little hello, a shared interest, or a new connection. I’d love to hear from you.
+          </p>
+          <span class="intro-star" aria-hidden="true">✧</span>
+        </header>
+        <div class="editorial-grid">
+          <!-- Section: FIND ME HERE. -->
+          <section class="panel contact-details">
+            <p class="handnote">My little corner is open. ♡</p>
+            <h2>FIND ME HERE</h2>
+            <dl>
+              <dt>School email</dt>
+              <dd>
+                <a href="mailto:0326-1142@lspu.edu.ph">
+                  0326-1142@lspu.edu.ph
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </dd>
+              <dt>Personal email</dt>
+              <dd>
+                <a href="mailto:mamugaypoleene@gmail.com">
+                  mamugaypoleene@gmail.com
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </dd>
+              <dt>Instagram</dt>
+              <dd>
+                <a
+                  href="https://www.instagram.com/yk_kayleene/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  @yk_kayleene
+                  <span aria-hidden="true">↗</span>
+                  <span class="sr-only">(opens in a new tab)</span>
+                </a>
+              </dd>
+            </dl>
+            <p>Based in San Pablo City, Laguna, Philippines.</p>
+            <div class="contact-note">
+              <span aria-hidden="true">✧</span>
+              <p>Curious minds and kind conversations are always welcome.</p>
+            </div>
+          </section>
+          <!-- Section: LEAVE A LITTLE NOTE. -->
+          <section class="panel form-panel">
+            <h2>LEAVE A LITTLE NOTE</h2>
+            <p id="form-note">
+              This is a demonstration form for my school project. Nothing is sent or saved. To get
+              in touch, use one of the email links.
+            </p>
+            <!-- Demonstration only: fields are validated, but no message is sent. -->
+            <form id="contact-form" aria-describedby="form-note">
+              <fieldset id="message-fields" disabled>
+                <legend class="sr-only">Demonstration message</legend>
+                <div class="form-row">
+                  <label for="name">
+                    Your name
+                    <input
+                      id="name"
+                      name="name"
+                      autocomplete="name"
+                      required
+                      maxlength="100"
+                      placeholder="What should I call you?"
+                    />
+                  </label>
+                  <label for="email">
+                    Email address
+                    <input
+                      id="email"
+                      name="email"
+                      type="email"
+                      autocomplete="email"
+                      required
+                      maxlength="200"
+                      placeholder="you@example.com"
+                    />
+                  </label>
+                </div>
+                <label for="subject">
+                  Subject
+                  <input
+                    id="subject"
+                    name="subject"
+                    required
+                    maxlength="160"
+                    placeholder="A little hello..."
+                  />
+                </label>
+                <label for="message">
+                  Your message
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    required
+                    maxlength="3000"
+                    placeholder="What’s on your mind?"
+                  ></textarea>
+                </label>
+                <button class="button" type="submit">
+                  Preview my note
+                  <span aria-hidden="true">↗</span>
+                </button>
+              </fieldset>
+              <noscript>
+                <p>
+                  The demo preview needs JavaScript. You can still use the email links to contact
+                  me.
+                </p>
+              </noscript>
+              <div id="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </section>
+        </div>
+      </main>
+      <!-- Consistent footer shared by all pages. -->
+      <footer class="site-footer">
+        <a class="footer-signature" href="index.html">a little corner of Yheyhen ♡</a>
+        <p>Made with curiosity, care & a little pink.</p>
+        <a href="#main">Back to top ↑</a>
+        <small>© 2026 Poleene Kay A. Mamugay · ITEC 101 Personal Website</small>
+      </footer>
+    </div>
+    <!-- Native photo dialog: JavaScript supplies the selected image and caption. -->
+    <dialog class="lightbox" aria-labelledby="lightbox-caption">
+      <button class="lightbox-close" type="button" aria-label="Close enlarged photograph">
+        Close ×
+      </button>
+      <img src="images/portrait-960.webp" alt="" width="960" height="960" />
+      <p id="lightbox-caption"></p>
+    </dialog>
+  </body>
+</html>

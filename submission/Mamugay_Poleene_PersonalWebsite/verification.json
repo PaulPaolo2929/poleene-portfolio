@@ -1,0 +1,821 @@
+{
+  "viewports": [
+    {
+      "page": "index",
+      "width": 320,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "about",
+      "width": 320,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "hobbies",
+      "width": 320,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "gallery",
+      "width": 320,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "favorites",
+      "width": 320,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "dreams",
+      "width": 320,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "contact",
+      "width": 320,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "playlist",
+      "width": 320,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "index",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "about",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "hobbies",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "gallery",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "favorites",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "dreams",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "contact",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "playlist",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "index",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "about",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "hobbies",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "gallery",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "favorites",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "dreams",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "contact",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "playlist",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "index",
+      "width": 1024,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "about",
+      "width": 1024,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "hobbies",
+      "width": 1024,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "gallery",
+      "width": 1024,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "favorites",
+      "width": 1024,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "dreams",
+      "width": 1024,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "contact",
+      "width": 1024,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "playlist",
+      "width": 1024,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "index",
+      "width": 1440,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "about",
+      "width": 1440,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "hobbies",
+      "width": 1440,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "gallery",
+      "width": 1440,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "favorites",
+      "width": 1440,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "dreams",
+      "width": 1440,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "contact",
+      "width": 1440,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    },
+    {
+      "page": "playlist",
+      "width": 1440,
+      "overflow": false,
+      "broken": [],
+      "h1": 1
+    }
+  ],
+  "accessibility": [
+    {
+      "page": "index",
+      "violations": []
+    },
+    {
+      "page": "about",
+      "violations": []
+    },
+    {
+      "page": "hobbies",
+      "violations": []
+    },
+    {
+      "page": "gallery",
+      "violations": []
+    },
+    {
+      "page": "favorites",
+      "violations": []
+    },
+    {
+      "page": "dreams",
+      "violations": []
+    },
+    {
+      "page": "contact",
+      "violations": []
+    },
+    {
+      "page": "playlist",
+      "violations": []
+    }
+  ],
+  "interactions": [
+    {
+      "test": "Mobile menu opens",
+      "pass": true
+    },
+    {
+      "test": "Escape closes menu and restores focus",
+      "pass": true
+    },
+    {
+      "test": "Keyboard opens photograph dialog",
+      "pass": true
+    },
+    {
+      "test": "Dialog closes and returns focus",
+      "pass": true
+    },
+    {
+      "test": "Demo form previews text safely",
+      "pass": true
+    },
+    {
+      "test": "Reduced motion disables hero animation",
+      "pass": true
+    },
+    {
+      "test": "Skip link is first keyboard target",
+      "pass": true
+    },
+    {
+      "test": "Mobile navigation works without JavaScript",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "links": [
+    {
+      "page": "index",
+      "href": "#main",
+      "status": 200
+    },
+    {
+      "page": "index",
+      "href": "index.html",
+      "status": 200
+    },
+    {
+      "page": "index",
+      "href": "about.html",
+      "status": 200
+    },
+    {
+      "page": "index",
+      "href": "hobbies.html",
+      "status": 200
+    },
+    {
+      "page": "index",
+      "href": "gallery.html",
+      "status": 200
+    },
+    {
+      "page": "index",
+      "href": "favorites.html",
+      "status": 200
+    },
+    {
+      "page": "index",
+      "href": "dreams.html",
+      "status": 200
+    },
+    {
+      "page": "index",
+      "href": "contact.html",
+      "status": 200
+    },
+    {
+      "page": "index",
+      "href": "playlist.html",
+      "status": 200
+    },
+    {
+      "page": "index",
+      "href": "about.html#learning",
+      "status": 200
+    },
+    {
+      "page": "index",
+      "href": "hobbies.html#crochet",
+      "status": 200
+    },
+    {
+      "page": "index",
+      "href": "hobbies.html#art",
+      "status": 200
+    },
+    {
+      "page": "index",
+      "href": "gallery.html#documentary",
+      "status": 200
+    },
+    {
+      "page": "index",
+      "href": "favorites.html#cafe",
+      "status": 200
+    },
+    {
+      "page": "index",
+      "href": "hobbies.html#outdoors",
+      "status": 200
+    },
+    {
+      "page": "about",
+      "href": "#main",
+      "status": 200
+    },
+    {
+      "page": "about",
+      "href": "index.html",
+      "status": 200
+    },
+    {
+      "page": "about",
+      "href": "about.html",
+      "status": 200
+    },
+    {
+      "page": "about",
+      "href": "hobbies.html",
+      "status": 200
+    },
+    {
+      "page": "about",
+      "href": "gallery.html",
+      "status": 200
+    },
+    {
+      "page": "about",
+      "href": "favorites.html",
+      "status": 200
+    },
+    {
+      "page": "about",
+      "href": "dreams.html",
+      "status": 200
+    },
+    {
+      "page": "about",
+      "href": "contact.html",
+      "status": 200
+    },
+    {
+      "page": "about",
+      "href": "playlist.html",
+      "status": 200
+    },
+    {
+      "page": "about",
+      "href": "images/content-certificate-960.webp",
+      "status": 200
+    },
+    {
+      "page": "about",
+      "href": "images/python-certificate-960.webp",
+      "status": 200
+    },
+    {
+      "page": "hobbies",
+      "href": "#main",
+      "status": 200
+    },
+    {
+      "page": "hobbies",
+      "href": "index.html",
+      "status": 200
+    },
+    {
+      "page": "hobbies",
+      "href": "about.html",
+      "status": 200
+    },
+    {
+      "page": "hobbies",
+      "href": "hobbies.html",
+      "status": 200
+    },
+    {
+      "page": "hobbies",
+      "href": "gallery.html",
+      "status": 200
+    },
+    {
+      "page": "hobbies",
+      "href": "favorites.html",
+      "status": 200
+    },
+    {
+      "page": "hobbies",
+      "href": "dreams.html",
+      "status": 200
+    },
+    {
+      "page": "hobbies",
+      "href": "contact.html",
+      "status": 200
+    },
+    {
+      "page": "hobbies",
+      "href": "playlist.html",
+      "status": 200
+    },
+    {
+      "page": "hobbies",
+      "href": "gallery.html#documentary",
+      "status": 200
+    },
+    {
+      "page": "gallery",
+      "href": "#main",
+      "status": 200
+    },
+    {
+      "page": "gallery",
+      "href": "index.html",
+      "status": 200
+    },
+    {
+      "page": "gallery",
+      "href": "about.html",
+      "status": 200
+    },
+    {
+      "page": "gallery",
+      "href": "hobbies.html",
+      "status": 200
+    },
+    {
+      "page": "gallery",
+      "href": "gallery.html",
+      "status": 200
+    },
+    {
+      "page": "gallery",
+      "href": "favorites.html",
+      "status": 200
+    },
+    {
+      "page": "gallery",
+      "href": "dreams.html",
+      "status": 200
+    },
+    {
+      "page": "gallery",
+      "href": "contact.html",
+      "status": 200
+    },
+    {
+      "page": "gallery",
+      "href": "playlist.html",
+      "status": 200
+    },
+    {
+      "page": "gallery",
+      "href": "images/family-960.webp",
+      "status": 200
+    },
+    {
+      "page": "gallery",
+      "href": "images/friends-960.webp",
+      "status": 200
+    },
+    {
+      "page": "gallery",
+      "href": "images/childhood-960.webp",
+      "status": 200
+    },
+    {
+      "page": "gallery",
+      "href": "images/highschool-960.webp",
+      "status": 200
+    },
+    {
+      "page": "gallery",
+      "href": "images/senior-highschool-960.webp",
+      "status": 200
+    },
+    {
+      "page": "gallery",
+      "href": "images/friends-graduation-960.webp",
+      "status": 200
+    },
+    {
+      "page": "gallery",
+      "href": "images/nature-960.webp",
+      "status": 200
+    },
+    {
+      "page": "gallery",
+      "href": "images/roadtrip-960.webp",
+      "status": 200
+    },
+    {
+      "page": "gallery",
+      "href": "images/cafe-960.webp",
+      "status": 200
+    },
+    {
+      "page": "gallery",
+      "href": "images/documentary-960.webp",
+      "status": 200
+    },
+    {
+      "page": "gallery",
+      "href": "images/documentary-team-960.webp",
+      "status": 200
+    },
+    {
+      "page": "favorites",
+      "href": "#main",
+      "status": 200
+    },
+    {
+      "page": "favorites",
+      "href": "index.html",
+      "status": 200
+    },
+    {
+      "page": "favorites",
+      "href": "about.html",
+      "status": 200
+    },
+    {
+      "page": "favorites",
+      "href": "hobbies.html",
+      "status": 200
+    },
+    {
+      "page": "favorites",
+      "href": "gallery.html",
+      "status": 200
+    },
+    {
+      "page": "favorites",
+      "href": "favorites.html",
+      "status": 200
+    },
+    {
+      "page": "favorites",
+      "href": "dreams.html",
+      "status": 200
+    },
+    {
+      "page": "favorites",
+      "href": "contact.html",
+      "status": 200
+    },
+    {
+      "page": "favorites",
+      "href": "playlist.html",
+      "status": 200
+    },
+    {
+      "page": "dreams",
+      "href": "#main",
+      "status": 200
+    },
+    {
+      "page": "dreams",
+      "href": "index.html",
+      "status": 200
+    },
+    {
+      "page": "dreams",
+      "href": "about.html",
+      "status": 200
+    },
+    {
+      "page": "dreams",
+      "href": "hobbies.html",
+      "status": 200
+    },
+    {
+      "page": "dreams",
+      "href": "gallery.html",
+      "status": 200
+    },
+    {
+      "page": "dreams",
+      "href": "favorites.html",
+      "status": 200
+    },
+    {
+      "page": "dreams",
+      "href": "dreams.html",
+      "status": 200
+    },
+    {
+      "page": "dreams",
+      "href": "contact.html",
+      "status": 200
+    },
+    {
+      "page": "dreams",
+      "href": "playlist.html",
+      "status": 200
+    },
+    {
+      "page": "contact",
+      "href": "#main",
+      "status": 200
+    },
+    {
+      "page": "contact",
+      "href": "index.html",
+      "status": 200
+    },
+    {
+      "page": "contact",
+      "href": "about.html",
+      "status": 200
+    },
+    {
+      "page": "contact",
+      "href": "hobbies.html",
+      "status": 200
+    },
+    {
+      "page": "contact",
+      "href": "gallery.html",
+      "status": 200
+    },
+    {
+      "page": "contact",
+      "href": "favorites.html",
+      "status": 200
+    },
+    {
+      "page": "contact",
+      "href": "dreams.html",
+      "status": 200
+    },
+    {
+      "page": "contact",
+      "href": "contact.html",
+      "status": 200
+    },
+    {
+      "page": "contact",
+      "href": "playlist.html",
+      "status": 200
+    },
+    {
+      "page": "playlist",
+      "href": "#main",
+      "status": 200
+    },
+    {
+      "page": "playlist",
+      "href": "index.html",
+      "status": 200
+    },
+    {
+      "page": "playlist",
+      "href": "about.html",
+      "status": 200
+    },
+    {
+      "page": "playlist",
+      "href": "hobbies.html",
+      "status": 200
+    },
+    {
+      "page": "playlist",
+      "href": "gallery.html",
+      "status": 200
+    },
+    {
+      "page": "playlist",
+      "href": "favorites.html",
+      "status": 200
+    },
+    {
+      "page": "playlist",
+      "href": "dreams.html",
+      "status": 200
+    },
+    {
+      "page": "playlist",
+      "href": "contact.html",
+      "status": 200
+    },
+    {
+      "page": "playlist",
+      "href": "playlist.html",
+      "status": 200
+    }
+  ],
+  "performance": {
+    "environment": "Local Chromium, unthrottled; not a Lighthouse score",
+    "domContentLoadedMs": 138,
+    "loadMs": 195,
+    "resourceBytes": 1240529
+  }
+}

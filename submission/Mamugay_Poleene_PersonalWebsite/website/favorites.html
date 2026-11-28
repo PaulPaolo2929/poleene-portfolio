@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Document metadata, local stylesheets, and deferred enhancements. -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#fcecf3" />
+    <meta
+      name="description"
+      content="Favorites — the personal website of Poleene Kay Mamugay, also known as Yheyhen."
+    />
+    <title>Favorites · Poleene / Yheyhen</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <!-- Keyboard users can jump directly to the page content. -->
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="site-shell">
+      <!-- Shared site header and responsive navigation. -->
+      <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Yheyhen, home">
+          yheyhen
+          <span aria-hidden="true">♡</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+          Menu
+          <span aria-hidden="true">☰</span>
+        </button>
+        <nav id="main-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About me</a>
+          <a href="hobbies.html">Hobbies</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="favorites.html" aria-current="page">Favorites</a>
+          <a href="dreams.html">Dreams</a>
+          <a href="contact.html">Contact</a>
+          <a href="playlist.html">Playlist</a>
+        </nav>
+      </header>
+      <!-- Page content: keep one main heading (h1) per page. -->
+      <main id="main">
+        <header class="page-intro">
+          <p class="eyebrow">04 / LITTLE JOYS, BIG FEELINGS</p>
+          <h1>MY FAVORITE THINGS.</h1>
+          <p class="intro-copy">
+            A little pink, a good drink, and somewhere peaceful to watch the sunset.
+          </p>
+          <span class="intro-star" aria-hidden="true">✧</span>
+        </header>
+        <div class="editorial-grid">
+          <!-- Section: ICED DEEP CHOCO, PLEASE.. -->
+          <section class="panel favorite-cafe" id="cafe">
+            <img
+              class="feature-image"
+              src="images/cafe-960.webp"
+              srcset="images/cafe-480.webp 480w, images/cafe-960.webp 960w"
+              sizes="(max-width: 700px) 90vw, 45vw"
+              alt="Poleene at a café with her drink"
+              width="960"
+              height="960"
+              fetchpriority="high"
+              decoding="async"
+            />
+            <p class="eyebrow">MY CAFÉ ORDER</p>
+            <h2>ICED DEEP CHOCO, PLEASE.</h2>
+            <p>
+              I love café hunting, and After Five is one of my favorite places. Their iced deep
+              choco is a little treat I look forward to.
+            </p>
+            <p>
+              When it comes to meals, I’m happiest with vegetables and a comforting bowl of soup.
+            </p>
+          </section>
+          <!-- Section: A SOFT SPOT FOR PINK. -->
+          <section class="panel">
+            <p class="eyebrow">MY PERSONAL PALETTE</p>
+            <h2>A SOFT SPOT FOR PINK</h2>
+            <div class="swatch-row">
+              <div>
+                <span class="swatch pink-swatch"></span>
+                <h3>Pink, always</h3>
+                <p>I’ve loved it since I was little. It’s cute, soft, and lovely to look at.</p>
+              </div>
+              <div>
+                <span class="swatch green-swatch"></span>
+                <h3>A little green</h3>
+                <p>It reminds me of trees, nature, and peaceful days outside.</p>
+              </div>
+            </div>
+            <h2 class="spaced-heading">PLACES TO EXHALE</h2>
+            <ul class="simple-list">
+              <li>
+                <strong>Sampalok Lake</strong>
+                <br />
+                A favorite place close to home.
+              </li>
+              <li>
+                <strong>The highlands</strong>
+                <br />
+                Mountain views, a cool breeze, and a sunset to stay for.
+              </li>
+            </ul>
+          </section>
+          <!-- Section: ON REPEAT. -->
+          <section class="panel">
+            <p class="eyebrow">THE MOOD BOARD</p>
+            <h2>ON REPEAT</h2>
+            <table>
+              <caption>A few things I always come back to</caption>
+              <thead>
+                <tr>
+                  <th scope="col">The mood</th>
+                  <th scope="col">My pick</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">A pop kind of day</th>
+                  <td>Ariana Grande</td>
+                </tr>
+                <tr>
+                  <th scope="row">A song for the feeling</th>
+                  <td>Taylor Swift</td>
+                </tr>
+                <tr>
+                  <th scope="row">A bolder mood</th>
+                  <td>Hev Abi</td>
+                </tr>
+                <tr>
+                  <th scope="row">Movie night</th>
+                  <td>Action, horror & mystery</td>
+                </tr>
+                <tr>
+                  <th scope="row">A slow afternoon</th>
+                  <td>Café hunting & nature</td>
+                </tr>
+              </tbody>
+            </table>
+            <a class="text-link" href="playlist.html">
+              Browse my favorite songs
+              <span aria-hidden="true">↗</span>
+            </a>
+          </section>
+          <!-- Section: KEEP BELIEVING. KEEP GOING.. -->
+          <section class="panel closing-panel quote-panel">
+            <p class="eyebrow">A REMINDER TO MYSELF</p>
+            <h2>
+              KEEP BELIEVING.
+              <br />
+              KEEP GOING.
+            </h2>
+            <blockquote>
+              “Don’t doubt your abilities. Keep doing what you love, and you’ll reach the success
+              you’re working toward.”
+            </blockquote>
+            <p>My personal encouragement, translated from Filipino.</p>
+            <span class="handnote">You’re growing, even on quiet days. ♡</span>
+          </section>
+        </div>
+      </main>
+      <!-- Consistent footer shared by all pages. -->
+      <footer class="site-footer">
+        <a class="footer-signature" href="index.html">a little corner of Yheyhen ♡</a>
+        <p>Made with curiosity, care & a little pink.</p>
+        <a href="#main">Back to top ↑</a>
+        <small>© 2026 Poleene Kay A. Mamugay · ITEC 101 Personal Website</small>
+      </footer>
+    </div>
+    <!-- Native photo dialog: JavaScript supplies the selected image and caption. -->
+    <dialog class="lightbox" aria-labelledby="lightbox-caption">
+      <button class="lightbox-close" type="button" aria-label="Close enlarged photograph">
+        Close ×
+      </button>
+      <img src="images/portrait-960.webp" alt="" width="960" height="960" />
+      <p id="lightbox-caption"></p>
+    </dialog>
+  </body>
+</html>

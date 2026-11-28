@@ -1,0 +1,4 @@
+Open website/index.html to view the portfolio.
+Open rubric-report.html for the rubric, evidence and verification results.
+See website-link.txt for the hosted URL.
+Use presentation-guide.txt to prepare your own required recording.

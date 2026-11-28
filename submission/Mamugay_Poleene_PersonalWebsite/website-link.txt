@@ -1,0 +1,6 @@
+﻿Website: https://poleene-yheyhen-portfolio.ruralprawn3.chatgpt.site
+Status: Published successfully; public access enabled for evaluation.
+Technology: HTML5, CSS3, vanilla JavaScript.
+Publication verified: November 24, 2026.
+Version: 1
+

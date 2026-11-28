@@ -1,0 +1,53 @@
+IMAGE REVIEW AND SELECTION
+
+All 20 supplied image files were visually reviewed in asset-contact-sheet.jpg.
+
+MYSELF (1).jfif — chosen for the hero. The three-quarter pose, dark clothing
+and flowing hair contrast with blush and support the reference's layered
+composition. Background extracted with the built-in image generation tool;
+final optimized files: portfolio/images/hero-480.webp and hero-960.webp.
+
+MYSELF.jfif — chosen for the tilted About portrait and biography. Its direct
+view, glasses and white shirt give the introduction a personal, everyday tone.
+
+MY SMALL BUSSINESS.jfif — paired products demonstrate the crochet work.
+MY SMALL BUSINESS (1).jfif — single packaged character is the featured work.
+MY ARTWORKS.jfif — actual art and materials, not an invented project mockup.
+ME AS A DOCUMENTER IN NSTP.jfif — documents the student's actual involvement.
+MY TEAM MEMBER IN DOCUMENTARY.jfif — supports the team-based school story.
+
+COFFEE MY FAV DEEP CHOCO.jfif, ROADTRIPS.jfif, NATURE LOVER.jfif — selected
+for café, outdoor interests and personal moments. Their green and warm tones
+balance the pink page surfaces.
+
+Family, both friends photographs, baby picture, high school and senior high
+school photos — selected for the captioned memories gallery. Senior high
+school also supports the qualifications panel on the home page.
+
+CISCO CERTIFICATION.jfif and the Content Creation certificate — provided
+as viewable course evidence on About. Certificate links open larger images.
+The Content Creation completion date is June 3, 2026, as confirmed by user.
+
+QUALIFICATION TESDA _COMPUTER SYSTEMS SERVICING NC.png and
+QUALIFICATION TESDA_ PROGRAMMING (JAVA) NC III .png — excluded from the
+public asset set because they show course information, not personal awards.
+The original files remain untouched.
+
+No video files, sales figures, testimonials or before/after results were
+supplied. No evidence was manufactured. The home page uses a photographic
+life panel in place of a video panel, and a qualitative crochet-work feature.
+
+HERO EDIT PROMPT (BUILT-IN IMAGE TOOL)
+Use case: background-extraction. Edit target: the supplied photograph of
+Poleene in a black off-shoulder top. Remove only the room background,
+producing a clean photographic cutout on genuine transparent alpha for a
+portfolio hero. Preserve her exact face, facial features, natural skin tone,
+black hair, pose, arms, hands, clothing and proportions. No beautification,
+no added features, no illustration. Preserve fine hair edges and the full
+visible body through bottom edge. Crop transparent margins closely while
+retaining all of her. Save the output image for use as a local website asset.
+
+The selected output was visually checked against the source. As with any
+generative extraction, fine texture may differ; the supplied original remains
+available for comparison. All other photographs were only resized/encoded
+for delivery and cropped by CSS in their layout, without generative editing.
